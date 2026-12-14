@@ -54,6 +54,20 @@ src/
 - `npm run preview` - Preview production build
 - `npm run lint` - Run ESLint
 
+## 🎨 Customization
+
+Most of the content lives in plain data and component files, so you can update it without touching the layout:
+
+- `src/data/projects.ts` - project cards (title, description, tags, link)
+- `src/data/experiences.ts` - experience cards (role, company, period, description)
+- `src/components/Introduction.tsx` - headline and rotating roles
+- `src/components/Information.tsx` - personal values section
+- `src/index.css` - shared component styles such as `.card-base`
+
+## 🌐 Deployment
+
+Run `npm run build` to create the `dist/` folder. The build also copies `index.html` to `404.html`, so client-side routes work on static hosts such as GitHub Pages. Upload the contents of `dist/` to your host.
+
 ## 📧 Contact
 
 - **LinkedIn**: [linkedin.com/in/gamze-ipek](http://linkedin.com/in/gamze-ipek)
