@@ -28,7 +28,7 @@ const Information = () => {
       </div>
 
       <div className="container mx-auto px-8 md:px-16 lg:px-32 relative z-10">
-        <div className="flex flex-col md:flex-row items-center justify-between gap-6 md:gap-12 mb-16">
+        <div className="flex flex-col md:flex-row items-start justify-between gap-6 md:gap-12 mb-16">
           <div className="flex-1 text-center md:text-right space-y-2 md:space-y-4">
             <h2 className="info-subsection-title">Ownership</h2>
             <p className="info-subsection-text">
@@ -64,7 +64,7 @@ const Information = () => {
           <span className="absolute left-1/2 top-3/4 -translate-x-1/2 -translate-y-1/2 w-4 h-4 rounded-full bg-orange ring-4 ring-yellow" />
         </div>
 
-        <div className="flex flex-col md:flex-row items-center justify-between gap-6 md:gap-12">
+        <div className="flex flex-col md:flex-row items-start justify-between gap-6 md:gap-12">
           <div className="flex-1 text-center md:text-right space-y-2 md:space-y-4">
             <h2 className="info-subsection-title">Quality &amp; Reliability</h2>
             <p className="info-subsection-text">
@@ -77,7 +77,7 @@ const Information = () => {
 
           <div className="flex-1 text-center md:text-left space-y-2 md:space-y-4">
             <h2 className="info-subsection-title">
-              Collaboration &amp; Community
+              Collaboration
             </h2>
             <p className="info-subsection-text">
               I focus on open-source work, building and maintaining SlaTrap.
