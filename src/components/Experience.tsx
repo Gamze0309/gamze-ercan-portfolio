@@ -4,20 +4,13 @@ import { experiences } from "../data/experiences";
 const Experience = () => {
   return (
     <div id={SECTION_IDS.EXPERIENCE} className="section-container bg-light">
-      <div className="container lg:px-16">
+      <div className="container px-16 my-auto">
         <h2 className="section-title">
           My Career Journey{" "}
           <span role="img" aria-label="rocket">
             🚀
           </span>
         </h2>
-        <p className="section-subtitle">
-          Professional experience includes internships during education, with a
-          key one at Havelsan. Graduated from Karadeniz Technical University
-          with the second-highest GPA, then focused primarily on full-stack
-          development.
-          Experienced in Agile methodology and collaborative Git workflows.
-        </p>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
           {experiences.map((exp) => (
             <div key={exp.id} className="card-base">

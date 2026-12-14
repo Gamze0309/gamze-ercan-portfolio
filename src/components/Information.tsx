@@ -27,8 +27,8 @@ const Information = () => {
         ★
       </div>
 
-      <div className="container mx-auto px-8 md:px-16 lg:px-32 relative z-10">
-        <div className="flex flex-col md:flex-row items-start justify-between gap-6 md:gap-12 mb-16">
+      <div className="container mx-auto lg:px-16 relative z-10">
+        <div className="flex flex-col md:flex-row items-start justify-between gap-6 md:gap-12 mb-4">
           <div className="flex-1 text-center md:text-right space-y-2 md:space-y-4">
             <h2 className="info-subsection-title">Ownership</h2>
             <p className="info-subsection-text">
@@ -64,26 +64,51 @@ const Information = () => {
           <span className="absolute left-1/2 top-3/4 -translate-x-1/2 -translate-y-1/2 w-4 h-4 rounded-full bg-orange ring-4 ring-yellow" />
         </div>
 
-        <div className="flex flex-col md:flex-row items-start justify-between gap-6 md:gap-12">
+        <div className="flex flex-col md:flex-row items-start justify-between gap-6 md:gap-12 mb-4">
           <div className="flex-1 text-center md:text-right space-y-2 md:space-y-4">
             <h2 className="info-subsection-title">Quality &amp; Reliability</h2>
             <p className="info-subsection-text">
               I value clean, reliable software. I write unit tests to protect
               core functionality and prevent regressions, and I look for root
-              causes rather than patching symptoms. At Huawei, I improved panel
-              execution performance by 25%.
+              causes rather than patching symptoms. I also care about building
+              software that stays fast as it grows.
             </p>
           </div>
 
           <div className="flex-1 text-center md:text-left space-y-2 md:space-y-4">
-            <h2 className="info-subsection-title">
-              Collaboration
-            </h2>
+            <h2 className="info-subsection-title">Collaboration</h2>
             <p className="info-subsection-text">
               I focus on open-source work, building and maintaining SlaTrap.
               Previously, I collaborated with cross-functional teams and
               customers through code reviews and agile practices. I also
               volunteer biweekly in Trondheim while learning Norwegian.
+            </p>
+          </div>
+        </div>
+
+        <div
+          className="relative flex justify-center py-2 md:hidden"
+          aria-hidden="true"
+        >
+          <div className="w-px h-16 bg-dark/30" />
+        </div>
+
+        <div className="flex flex-col md:flex-row items-start justify-between gap-6 md:gap-12">
+          <div className="flex-1 text-center md:text-right space-y-2 md:space-y-4">
+            <h2 className="info-subsection-title">Growth</h2>
+            <p className="info-subsection-text">
+              I started building professional experience during my studies,
+              through internships including one at Havelsan. I keep growing by
+              taking on problems I have not solved before.
+            </p>
+          </div>
+
+          <div className="flex-1 text-center md:text-left space-y-2 md:space-y-4">
+            <h2 className="info-subsection-title">Foundations</h2>
+            <p className="info-subsection-text">
+              I graduated from Karadeniz Technical University with the
+              second-highest GPA in my department. I bring that discipline into
+              agile teams and collaborative Git workflows.
             </p>
           </div>
         </div>

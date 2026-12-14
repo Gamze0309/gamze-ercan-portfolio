@@ -7,7 +7,7 @@ export const experiences: Experience[] = [
     company: "Huawei",
     period: "07/2024 – 06/2025",
     description:
-      "Engineered features and collaborated with an international team on the DevEco Studio project using JavaScript, TypeScript, React, HTML, and CSS. Built custom React components with 95% UI consistency across platforms. Developed core logic to support IDE features, enhancing system reliability and maintainability.",
+      "At Huawei, I worked in an international, cross-functional engineering environment, developing cross-platform features for DevEco Studio. This experience strengthened my ability to navigate complex technical requirements, collaborate across teams, and balance performance, maintainability, and user experience."
   },
   {
     id: 2,
@@ -15,7 +15,7 @@ export const experiences: Experience[] = [
     company: "Teknopar Industrial Automation",
     period: "11/2021 – 05/2024",
     description:
-      "Developed innovative solutions for digital twin projects using React, TypeScript, Java Spring Boot, and Python. Designed user-friendly interfaces with Figma and managed project requirements.",
+      "At Teknopar, I worked in a multidisciplinary environment, developing industrial automation and digital twin solutions. Collaborating with customers and cross-functional teams improved my ability to translate requirements into technical solutions while tracking deadlines and coordinating deliverables."
   },
   {
     id: 3,
