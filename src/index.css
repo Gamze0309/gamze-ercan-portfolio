@@ -46,7 +46,7 @@
   }
 
   .card-base {
-    @apply bg-light/80 rounded-2xl p-6 shadow-sm border border-orange;
+    @apply bg-light/80 rounded-2xl p-4 shadow-sm border border-orange;
   }
 
   .card-hover {

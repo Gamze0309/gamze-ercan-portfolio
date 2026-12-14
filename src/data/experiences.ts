@@ -12,7 +12,7 @@ export const experiences: Experience[] = [
   {
     id: 2,
     role: "Software Engineer",
-    company: "Teknopar Industrial Automation",
+    company: "Teknopar",
     period: "11/2021 – 05/2024",
     description:
       "At Teknopar, I worked in a multidisciplinary environment, developing industrial automation and digital twin solutions. Collaborating with customers and cross-functional teams improved my ability to translate requirements into technical solutions while tracking deadlines and coordinating deliverables."

@@ -1,21 +1,21 @@
 import type { Project } from "../types";
 
 export const projects: Project[] = [
-    {
+  {
     id: 1,
-    title: "Config-Driven Analytics Platform",
+    title: "SlaTrap",
     description:
-          "A config-driven suite of frontend demos: type-safe forms, React performance, and multi-tenant admin patterns. Built with a strong focus on scalability, type safety, and performance.",
-    tags: ["React", "TypeScript", "HTML", "CSS"],
-    link: "https://github.com/Gamze0309/config-driven-analytics-platform",
+      "An open-source Node.js/TypeScript npm package for payment incident intelligence. It provides API inspection and interception utilities for payment failure analysis, and is being extended with RAG pipelines for contextual error diagnosis.",
+    tags: ["TypeScript", "Node.js", "npm", "RAG", "LLM"],
+    link: "https://www.npmjs.com/package/@slatrap/slatrap?activeTab=readme",
   },
   {
     id: 2,
-    title: "Poké Atlas",
+    title: "Config-Driven Analytics Platform",
     description:
-      "Poké Atlas allows users to explore detailed Pokémon information (including abilities, evolution chains, and stats) through a clean, responsive, and automated development workflow.",
-    tags: ["Next", "Redux Toolkit", "React Bootstrap"],
-    link: "https://poke-atlas-ruddy.vercel.app/",
+      "A config-driven suite of frontend demos: type-safe forms, React performance, and multi-tenant admin patterns. Built with a strong focus on scalability, type safety, and performance.",
+    tags: ["React", "TypeScript", "HTML", "CSS"],
+    link: "https://github.com/Gamze0309/config-driven-analytics-platform",
   },
   {
     id: 3,
