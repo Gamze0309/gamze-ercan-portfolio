@@ -27,56 +27,63 @@ const Information = () => {
         ★
       </div>
 
-      <div className="container mx-auto lg:px-16 relative z-10">
-        <div className="flex flex-col md:flex-row items-center justify-between gap-6 md:gap-12">
+      <div className="container mx-auto px-8 md:px-16 lg:px-32 relative z-10">
+        <div className="flex flex-col md:flex-row items-center justify-between gap-6 md:gap-12 mb-16">
           <div className="flex-1 text-center md:text-right space-y-2 md:space-y-4">
-            <h2 className="info-subsection-title">UI Enthusiast</h2>
+            <h2 className="info-subsection-title">Ownership</h2>
             <p className="info-subsection-text">
-              UI enthusiast with a focus on frontend development, dedicated to
-              translating designs from Figma into consistent, polished
-              interfaces. Passionate about improving every detail, ensuring
-              usability, and delivering work that feels complete and satisfying.
+              I take ownership of the full product lifecycle, from architecture
+              and implementation to experimentation and continuous improvement.
+              On SlaTrap, I work independently to design, publish, and maintain
+              an open-source npm package.
             </p>
           </div>
 
           <div className="flex-1 text-center md:text-left space-y-2 md:space-y-4">
-            <h2 className="info-subsection-title">Problem Solver</h2>
+            <h2 className="info-subsection-title">Adaptability</h2>
             <p className="info-subsection-text">
-              Problem solver with a passion for coding since high school,
-              tackling programming challenges with persistence and focus.
-              Committed to finding solutions, learning from mistakes and
-              continuously improving results through disciplined iteration.
+              I adapt quickly to new languages and frameworks. At Huawei, I
+              delivered production interface components in Rust with the Druid
+              library, and I keep exploring AI-assisted tools to work more
+              efficiently.
             </p>
           </div>
         </div>
 
-        <div className="info-center-icon mx-auto">
-          <div className="absolute inset-0 border-2 border-dark/20 rounded-full"></div>
-          <div className="absolute w-full h-0.5 bg-dark/20"></div>
-          <div className="absolute h-full w-0.5 bg-dark/20"></div>
-          <div className="relative w-14 h-14 md:w-20 md:h-20 bg-yellow rounded-full flex items-center justify-center">
-            <div className="w-8 h-8 md:w-12 md:h-12 bg-orange rounded-full"></div>
-          </div>
+        <div
+          className="relative flex justify-center py-2 md:hidden"
+          aria-hidden="true"
+        >
+          <div className="w-px h-16 bg-dark/30" />
+        </div>
+        <div
+          className="hidden md:block absolute left-1/2 top-0 bottom-0 -translate-x-1/2 w-px bg-dark/30"
+          aria-hidden="true"
+        >
+          <span className="absolute left-1/2 top-1/4 -translate-x-1/2 -translate-y-1/2 w-4 h-4 rounded-full bg-orange ring-4 ring-yellow" />
+          <span className="absolute left-1/2 top-3/4 -translate-x-1/2 -translate-y-1/2 w-4 h-4 rounded-full bg-orange ring-4 ring-yellow" />
         </div>
 
         <div className="flex flex-col md:flex-row items-center justify-between gap-6 md:gap-12">
           <div className="flex-1 text-center md:text-right space-y-2 md:space-y-4">
-            <h2 className="info-subsection-title">Principled Coder</h2>
+            <h2 className="info-subsection-title">Quality &amp; Reliability</h2>
             <p className="info-subsection-text">
-              Principled coder committed to writing clean, maintainable, and
-              reliable code. Follows best practices, applies TDD, SOLID
-              principles, and clean code standards to ensure predictable and
-              high-quality results.
+              I value clean, reliable software. I write unit tests to protect
+              core functionality and prevent regressions, and I look for root
+              causes rather than patching symptoms. At Huawei, I improved panel
+              execution performance by 25%.
             </p>
           </div>
 
           <div className="flex-1 text-center md:text-left space-y-2 md:space-y-4">
-            <h2 className="info-subsection-title">Team Player</h2>
+            <h2 className="info-subsection-title">
+              Collaboration &amp; Community
+            </h2>
             <p className="info-subsection-text">
-              Team player who collaborates closely with colleagues, offering
-              support on challenges while learning from their expertise to
-              achieve shared goals, and consistently contributes to a positive
-              and productive team environment.
+              I focus on open-source work, building and maintaining SlaTrap.
+              Previously, I collaborated with cross-functional teams and
+              customers through code reviews and agile practices. I also
+              volunteer biweekly in Trondheim while learning Norwegian.
             </p>
           </div>
         </div>

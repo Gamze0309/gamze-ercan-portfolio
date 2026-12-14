@@ -4,10 +4,10 @@ import animationData from "../assets/developer.json";
 import { ROLE_ROTATION_INTERVAL, SECTION_IDS } from "../constants";
 
 const ROLES = [
-  "UI Enthusiast",
+  "Full-Stack Developer",
+  "Backend Engineer",
+  "LLM Agent Builder",
   "Problem Solver",
-  "Principled Coder",
-  "Team Player",
 ];
 
 const Introduction = () => {
@@ -34,12 +34,12 @@ const Introduction = () => {
       </div>
       <div className="w-full md:w-2/3 flex-1 md:h-full bg-light flex flex-col justify-center px-6 sm:px-4 lg:px-12 gap-6 md:overflow-hidden md:pt-12">
         <h1 className="text-dark font-bold text-lg md:text-5xl sm:text-2xl leading-tight">
-          Gamze - Software engineer focused on clean execution, predictable
-          behavior, and reliable results.
+          Gamze - Full-stack engineer building performant, maintainable systems
+          with measurable impact.
         </h1>
         <p className="text-dark font-bold text-sm md:text-base mt-8">
-          Full-Stack Developer • Java • Spring Boot • React
-          • Next.js • JavaScript • TypeScript •{" "}
+          React • TypeScript • Node.js • Java (Spring Boot) • LLM-powered agents
+          •{" "}
           <span className="bg-dark text-yellow px-2 py-1 rounded">
             {ROLES[roleIndex]}
           </span>
